@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="E:/myStack/repos/Problems/Problems.MainStage/Problems.MainStage.csproj">
+    <BuildDependency Project="HashTable/HashTable.csproj" />
+  </Project>
+  <Project Path="E:/myStack/repos/Problems/TowPointers/TowPointers.csproj" />
+  <Project Path="HashTable/HashTable.csproj" Id="652cd6c1-7a6d-4328-b109-ef09b3096bb7">
+    <BuildDependency Project="Problems.Common/Problems.Common.csproj" />
+  </Project>
+  <Project Path="Problems.Common/Problems.Common.csproj" Id="c114f566-f486-4016-b3e1-56d2991df5ad" />
+</Solution>
