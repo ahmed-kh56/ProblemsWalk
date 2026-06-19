@@ -7,6 +7,14 @@ namespace Problems.MainStage
         static void Main()
         {
             new MajorityElementProblem().Run();
+
+            Console.WriteLine();
+            Console.WriteLine();
+            Console.WriteLine();
+            Console.WriteLine();
+            Console.WriteLine();
+
+
         }
     }
 }

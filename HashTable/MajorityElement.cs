@@ -3,9 +3,14 @@ using Problems.Common;
 
 namespace HashTable
 {
-    public class MajorityElementSolution : ISolution<int[], int>
+    internal class MajorityElementSolution : ISolution<int[], int>
     {
-        public int Solve(int[] nums)
+        public List<Func<int[], int>> ObsoleteSolutions => new List<Func<int[], int>>
+        {
+            Solve1
+        };
+
+        public int Solve1(int[] nums)
         {
             if (nums.Length <= 2) return nums[0];
             var countSet = new Dictionary<int, long>();
@@ -13,6 +18,8 @@ namespace HashTable
             countSet.Add(higher, 0);
             for (int i = 0; i < nums.Length; i++)
             {
+                if (countSet.TryGetValue(nums[i], out var element) && element >= nums.Length / 2)
+                    return nums[i];
                 if (countSet.TryGetValue(nums[i], out var item))
                 {
                     if (countSet[nums[i]] >= countSet[higher])
@@ -27,6 +34,24 @@ namespace HashTable
                 countSet[nums[i]]++;
             }
             return higher;
+        }
+        public int Solve(int[] nums)
+        {
+            if (nums.Length <= 2) return nums[0];
+
+            var candidate = nums[0];
+            var count = 0;
+            for (int i = 0; i < nums.Length; i++)
+            {
+                if (count == 0)
+                    candidate = nums[i];
+                if (nums[i] == candidate)
+                    count++;
+                else
+                    count--;
+            }
+            return candidate;
+
         }
     }
     public class MajorityElementProblem : Problem<int[], int>

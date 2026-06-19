@@ -6,6 +6,8 @@ namespace TowPointers
     internal class RemoveDuplicatesFromSortedArray2Solution
     : ISolution<int[], int>
     {
+        public List<Func<int[], int>> ObsoleteSolutions => new List<Func<int[], int>>();
+
         public static int RemoveDuplicates2(int[] nums)
         {
 
