@@ -1,20 +1,26 @@
-﻿using HashTable;
+﻿using DynamicProgramming;
 
-namespace Problems.MainStage
+namespace Problems.MainStage;
+
+internal class Program
 {
-    internal class Program
+    static void Main()
     {
-        static void Main()
-        {
-            new MajorityElementProblem().Run();
 
-            Console.WriteLine();
-            Console.WriteLine();
-            Console.WriteLine();
-            Console.WriteLine();
-            Console.WriteLine();
+        Console.WriteLine();
+        Console.WriteLine();
+        Console.WriteLine();
+        Console.WriteLine();
+        Console.WriteLine();
+
+        new LongestPalindromicSubstringProblem().Run();
+
+        Console.WriteLine();
+        Console.WriteLine();
+        Console.WriteLine();
+        Console.WriteLine();
+        Console.WriteLine();
 
 
-        }
     }
 }

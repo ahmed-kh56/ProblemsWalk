@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="DynamicProgramming/DynamicProgramming.csproj" Id="c6556a07-1216-4275-ac05-45720fab64a2" />
   <Project Path="E:/myStack/repos/Problems/Problems.MainStage/Problems.MainStage.csproj">
     <BuildDependency Project="HashTable/HashTable.csproj" />
   </Project>

@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\DynamicProgramming\DynamicProgramming.csproj" />
     <ProjectReference Include="..\HashTable\HashTable.csproj" />
     <ProjectReference Include="..\TowPointers\TowPointers.csproj" />
   </ItemGroup>

@@ -1,4 +1,4 @@
-﻿namespace Common;
+﻿namespace Problems.Common;
 
 public class TestCase<TInput, TResult>
 {
